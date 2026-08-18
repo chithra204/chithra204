@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @chithra204
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning c
-- 💞️ I'm still student
-- 📫 How to reach me chithra2004shree@gmail.com
+# Hi, I'm Chithra
 
-<!---
-chithra204/chithra204 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+BCA Student and aspiring Software Developer.
+
+I am passionate about Python, Data Analytics, Web Development, and Artificial Intelligence & Machine Learning.
+
+Currently, I am improving my programming and problem-solving skills while exploring new technologies and building practical projects.
+
+I enjoy learning through projects, experimenting with new ideas, and continuously improving my technical skills.
+
+Interested in collaboration, learning opportunities, and building meaningful projects.
+
+Email: [chithra2004shree@gmail.com](mailto:chithra2004shree@gmail.com)
+
